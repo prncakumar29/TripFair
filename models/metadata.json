@@ -1,0 +1,60 @@
+{
+    "model_name": "Gradient Boosting Regressor (HistGradientBoostingRegressor)",
+    "training_date": "2026-07-19 15:59:39",
+    "best_hyperparameters": {
+        "min_samples_leaf": 50,
+        "max_iter": 200,
+        "max_depth": 20,
+        "learning_rate": 0.1,
+        "l2_regularization": 1.0
+    },
+    "evaluation_metrics": {
+        "r2_score": 0.9556,
+        "mae": 1.0037,
+        "mse": 7.564,
+        "rmse": 2.7503,
+        "cv_5fold_r2": 0.9582
+    },
+    "selected_features": [
+        "passenger_count",
+        "pickup_longitude",
+        "pickup_latitude",
+        "dropoff_longitude",
+        "dropoff_latitude",
+        "trip_distance_km",
+        "trip_duration_min",
+        "pickup_hour",
+        "pickup_month",
+        "pickup_day",
+        "pickup_week",
+        "pickup_quarter",
+        "is_weekend",
+        "is_night_ride",
+        "is_rush_hour",
+        "average_speed_kmh",
+        "is_airport_trip",
+        "log_trip_distance_km",
+        "log_trip_duration_min",
+        "VendorID_2",
+        "RatecodeID_2",
+        "RatecodeID_3",
+        "RatecodeID_4",
+        "RatecodeID_5",
+        "RatecodeID_6",
+        "RatecodeID_99",
+        "payment_type_2",
+        "payment_type_3",
+        "payment_type_4",
+        "pickup_day_name_Tuesday",
+        "period_am_pm_PM",
+        "store_and_fwd_flag_Y"
+    ],
+    "target_column": "total_amount",
+    "library_versions": {
+        "python": "3.11+",
+        "pandas": "3.0.1",
+        "numpy": "2.4.2",
+        "scikit_learn": "1.9.0",
+        "joblib": "1.5.3"
+    }
+}

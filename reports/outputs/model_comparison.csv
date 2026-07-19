@@ -1,0 +1,6 @@
+Rank,Model,R2 Score,MAE ($),MSE,RMSE ($)
+1,Gradient Boosting Regressor,0.9551,1.0491,7.648,2.7655
+2,Random Forest Regressor,0.9538,1.0082,7.862,2.8039
+3,Linear Regression,0.9057,1.7363,16.0445,4.0056
+4,Ridge Regression,0.9057,1.7355,16.0477,4.006
+5,Lasso Regression,0.8636,1.8609,23.2138,4.8181
